@@ -7,6 +7,4 @@ dependencies:
   - numpy
   - matplotlib
   - requests
-  - json
-  - datetime
   - pytz
